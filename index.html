@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shashin Anupa - Personal Portfolio & Blog</title>
+
+    <!-- Meta tags for SEO -->
+    <meta name="description"
+        content="Personal portfolio and blog of Shashin Anupa, undergraduate in Information Technology. passionate about software development and problem solving.">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body class="dark-theme">
+
+    <!-- Navigation Area -->
+    <nav id="navbar" class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">SA<span class="dot">.</span></a>
+            <ul class="nav-links">
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#education" class="nav-link">Education</a></li>
+                <li><a href="#skills" class="nav-link">Skills</a></li>
+                <li><a href="#blog" class="nav-link">Blog</a></li>
+                <li><a href="#contact" class="nav-link nav-cta">Let's Talk</a></li>
+            </ul>
+            <div class="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero / About Section -->
+        <section id="about" class="hero-section">
+            <div class="hero-content fade-in-up">
+                <div class="hero-text">
+                    <span class="greeting">Hello, I'm</span>
+                    <h1 class="gradient-text">Shashin Anupa</h1>
+                    <h2 class="role">Software Developer & IT Undergraduate</h2>
+                    <p class="bio">
+                        A motivated and detail-oriented undergraduate in Information Technology with a solid foundation
+                        in mathematics and science. Passionate about software development, problem solving, and
+                        continuous learning.
+                    </p>
+                    <div class="hero-actions">
+                        <a href="#contact" class="btn btn-primary">Contact Me</a>
+                        <a href="#education" class="btn btn-secondary">View Profile</a>
+                    </div>
+                </div>
+                <div class="hero-image-wrapper">
+                    <img src="hero-bg.png" alt="Tech Background" class="hero-image fade-pulse">
+                </div>
+            </div>
+
+            <!-- Scroll Indicator -->
+            <div class="scroll-indicator">
+                <a href="#education">
+                    <span class="mouse">
+                        <span class="wheel"></span>
+                    </span>
+                </a>
+            </div>
+        </section>
+
+        <!-- Education Section -->
+        <section id="education" class="section">
+            <div class="section-container">
+                <h2 class="section-title fade-in">Education <span class="highlight">Journey</span></h2>
+
+                <div class="timeline">
+                    <!-- Timeline Item 1 -->
+                    <div class="timeline-item appear-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024 - Present</div>
+                            <h3 class="timeline-title">BSc (Hons) in Information Technology</h3>
+                            <h4 class="timeline-subtitle">Sri Lanka Institute of Information Technology (SLIIT)</h4>
+                            <p class="timeline-text">
+                                Currently pursuing undergraduate degree in IT, with a focus on software engineering,
+                                data structures, and system analysis.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 2 -->
+                    <div class="timeline-item appear-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2024</div>
+                            <h3 class="timeline-title">English Language Course</h3>
+                            <h4 class="timeline-subtitle">British Council, Sri Lanka</h4>
+                            <p class="timeline-text">
+                                Completed an English proficiency course to improve verbal and written communication
+                                skills.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 3 -->
+                    <div class="timeline-item appear-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2023</div>
+                            <h3 class="timeline-title">GCE Advanced Level</h3>
+                            <h4 class="timeline-subtitle">Sri John Kotelawala College, Kurunegala</h4>
+                            <p class="timeline-text">
+                                Combined Mathematics: C | Physics: C | Chemistry: S
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Timeline Item 4 -->
+                    <div class="timeline-item appear-scroll">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <div class="timeline-date">2014 - 2022</div>
+                            <h3 class="timeline-title">Secondary Education</h3>
+                            <h4 class="timeline-subtitle">Sri John Kotelawala College, Kurunegala</h4>
+                            <p class="timeline-text">
+                                Completed Ordinary Level and Advanced Level preparations in the science stream.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section section-darker">
+            <div class="section-container">
+                <h2 class="section-title fade-in">My <span class="highlight">Skills</span></h2>
+
+                <div class="skills-grid">
+                    <!-- Programming -->
+                    <div class="skill-category appear-scroll">
+                        <div class="category-header">
+                            <i class="fa-solid fa-code"></i>
+                            <h3>Programming</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Java</span>
+                            <span class="skill-tag">Python (Basic)</span>
+                            <span class="skill-tag">C (Basic)</span>
+                            <span class="skill-tag">HTML5</span>
+                            <span class="skill-tag">CSS3</span>
+                            <span class="skill-tag">JavaScript</span>
+                        </div>
+                    </div>
+
+                    <!-- Tools -->
+                    <div class="skill-category appear-scroll">
+                        <div class="category-header">
+                            <i class="fa-solid fa-wrench"></i>
+                            <h3>Tools & IDEs</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Git</span>
+                            <span class="skill-tag">Visual Studio Code</span>
+                            <span class="skill-tag">Eclipse</span>
+                        </div>
+                    </div>
+
+                    <!-- Soft Skills -->
+                    <div class="skill-category appear-scroll">
+                        <div class="category-header">
+                            <i class="fa-solid fa-people-arrows"></i>
+                            <h3>Soft Skills</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">Teamwork</span>
+                            <span class="skill-tag">Communication</span>
+                            <span class="skill-tag">Problem Solving</span>
+                            <span class="skill-tag">Time Management</span>
+                        </div>
+                    </div>
+
+                    <!-- Languages -->
+                    <div class="skill-category appear-scroll">
+                        <div class="category-header">
+                            <i class="fa-solid fa-language"></i>
+                            <h3>Languages</h3>
+                        </div>
+                        <div class="skill-tags">
+                            <span class="skill-tag">English (Proficient)</span>
+                            <span class="skill-tag">Sinhala (Native)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Interests Section (Small Bar) -->
+        <section class="section interests-bar">
+            <div class="marquee-container">
+                <div class="marquee-content">
+                    <span class="interest-item"><i class="fa-solid fa-book-open"></i> Reading Tech Blogs</span>
+                    <span class="interest-item"><i class="fa-solid fa-baseball-bat-ball"></i> Playing Cricket</span>
+                    <span class="interest-item"><i class="fa-solid fa-hand-holding-heart"></i> Volunteering</span>
+                    <!-- Duplicate for infinite scroll effect -->
+                    <span class="interest-item"><i class="fa-solid fa-book-open"></i> Reading Tech Blogs</span>
+                    <span class="interest-item"><i class="fa-solid fa-baseball-bat-ball"></i> Playing Cricket</span>
+                    <span class="interest-item"><i class="fa-solid fa-hand-holding-heart"></i> Volunteering</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- Blog Section -->
+        <section id="blog" class="section">
+            <div class="section-container">
+                <div class="section-header fade-in">
+                    <h2 class="section-title">Latest <span class="highlight">Articles</span></h2>
+                    <a href="#" class="view-all">View All <i class="fa-solid fa-arrow-right"></i></a>
+                </div>
+
+                <div class="blog-grid">
+                    <!-- Blog Card 1 -->
+                    <article class="blog-card appear-scroll">
+                        <div class="blog-img-wrapper">
+                            <img src="blog-data-structures.png" alt="Data Structures" class="card-img">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">Oct 24, 2026</span>
+                                <span class="blog-category">Technology</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Introduction to Data Structures in Java</a></h3>
+                            <p class="blog-excerpt">Exploring the fundamental data structures every software engineer
+                                should know...</p>
+                            <a href="#" class="read-more">Read Article</a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card 2 -->
+                    <article class="blog-card appear-scroll" style="transition-delay: 100ms;">
+                        <div class="blog-img-wrapper">
+                            <img src="blog-first-year.png" alt="First Year of IT" class="card-img">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">Nov 15, 2026</span>
+                                <span class="blog-category">Career</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Navigating the First Year of an IT Degree</a></h3>
+                            <p class="blog-excerpt">Lessons learned and tips for success during the crucial first year
+                                at SLIIT...</p>
+                            <a href="#" class="read-more">Read Article</a>
+                        </div>
+                    </article>
+
+                    <!-- Blog Card 3 -->
+                    <article class="blog-card appear-scroll" style="transition-delay: 200ms;">
+                        <div class="blog-img-wrapper">
+                            <img src="blog-vscode.png" alt="VS Code Setup" class="card-img">
+                        </div>
+                        <div class="blog-content">
+                            <div class="blog-meta">
+                                <span class="blog-date">Dec 02, 2026</span>
+                                <span class="blog-category">Development</span>
+                            </div>
+                            <h3 class="blog-title"><a href="#">Setting up the Perfect VS Code Environment</a></h3>
+                            <p class="blog-excerpt">My favorite extensions and configurations for maximum
+                                productivity...</p>
+                            <a href="#" class="read-more">Read Article</a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Footer / Contact Section -->
+    <footer id="contact" class="footer">
+        <div class="footer-container">
+            <div class="footer-top">
+                <div class="footer-info">
+                    <a href="#" class="logo">SA<span class="dot">.</span></a>
+                    <p class="footer-bio">Building solutions, learning new technologies, and writing about the journey.
+                    </p>
+                </div>
+
+                <div class="footer-contact">
+                    <h3>Get in Touch</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fa-solid fa-envelope"></i>
+                            <a href="mailto:shashinanupa365@gmail.com">shashinanupa365@gmail.com</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-phone"></i>
+                            <a href="tel:+940787134849">0787134849</a>
+                        </li>
+                        <li>
+                            <i class="fa-solid fa-location-dot"></i>
+                            <span>Kurunegala, Sri Lanka</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="footer-socials">
+                    <h3>Connect</h3>
+                    <div class="social-icons">
+                        <a href="#" class="social-icon" aria-label="LinkedIn"><i
+                                class="fa-brands fa-linkedin-in"></i></a>
+                        <a href="#" class="social-icon" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
+                        <a href="#" class="social-icon" aria-label="Twitter"><i class="fa-brands fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Shashin Anupa. All rights reserved.</p>
+                <div class="footer-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+
+</html>
